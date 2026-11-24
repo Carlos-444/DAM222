@@ -1,8 +1,5 @@
+import ConsultaUsuariosScreen from "../../screens/ConsultaUsuariosScreen";
 
-import { Redirect } from "expo-router";
-
-export default function index (){
-
-    return <Redirect href="/consulta" />
-
+export default function Index() {
+  return <ConsultaUsuariosScreen />;
 }

@@ -3,26 +3,25 @@ import { Ionicons } from "@expo/vector-icons";
 
 export default function TabsLayout() {
   return (
-    <Tabs>
-    <Tabs.Screen
+    <Tabs initialRouteName="consulta">
+      <Tabs.Screen
         name="index"
         options={{
-        title: "Inicio",
-        href: null,
+          href: null,
         }}
-    />
+      />
 
-    <Tabs.Screen
+      <Tabs.Screen
         name="alta"
         options={{
-        title: "Formulario",
-        tabBarIcon: ({ color, size }) => (
+          title: "Formulario",
+          tabBarIcon: ({ color, size }) => (
             <Ionicons name="person-add" size={size} color={color} />
-        ),
+          ),
         }}
-    />
+      />
 
-    <Tabs.Screen
+      <Tabs.Screen
         name="consulta"
         options={{
           title: "Listado",
