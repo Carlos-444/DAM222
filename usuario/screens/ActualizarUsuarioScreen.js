@@ -9,7 +9,7 @@ export default function ActualizarUsuarioScreen() {
   const [edad, setEdad] = useState(params.edad || '');
 
   const actualizarUsuario = () => {
-    // Solo navegación de regreso como solicitaste (sin editar datos aún)
+
     router.back();
   };
 
